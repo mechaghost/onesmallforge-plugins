@@ -1,0 +1,11 @@
+# Model a new part
+
+- Before writing features for a 3D-printed part, call `plan_fdm_design` (and `search_fdm_rules` for overhangs, holes, hinges, snaps, or mass-production rules) and lock in the target print orientation and load paths. Load `get_agent_skill({"name": "design-for-fdm"})` for the full FDM checklist.
+- For a common shape, call `search_parts` before building it from scratch. See `get_agent_skill` with `name: "reuse-part"` for finding and resizing a library copy.
+- Before modeling a mating feature, load `verify-fit` and write its fit requirements. Use named parameters for dimensions that drive the fit. Record dimensions from drawings or direct measurements as supplied. Mark sizes inferred from photos or incomplete drawings as estimated, including hole locations, relief depths, and radii.
+- Build the main solid first. For a hollow part, start with the exterior and an open cavity. Check bounds and piece count with `quick_check_model` before adding small features. Keep likely edits in constrained sketches and named face or edge references.
+- Use true CAD curves for rounded outlines, bends, and contoured shells, including when tracing a photo. Use sketch arcs, circular sweeps, or smooth bicubic NURBS lofts (`spline` sections or `smooth_profile: true` with `ruled: false`) for organic housings, grips, and fairings instead of faceted `ruled: true` polygon lofts. When cutting or joining details onto a smooth NURBS body, pre-union overlapping/coplanar cutters, keep blind recess floors cleanly inside sloping curved walls, and anchor stems or tongues slightly into their backing walls. Read `get_modeling_guide` with topic `curves` or `loft`. Ask before substituting straight segments if the required curve cannot be built.
+- Add one functional group at a time. Keep shallow recesses distinct from through-openings. After adding cuts or supports, check that they reach or join the intended body and that the original openings still work.
+- For a photo, verify silhouette and proportions from the best-matched view. Use saved photo alignment or an overlay when available. Run the fit guide before claiming that an estimated mating feature fits.
+
+A smooth-looking render can hide a blocked opening. Add a clearance probe or inspect a section as soon as the opening is built.

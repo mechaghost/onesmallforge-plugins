@@ -1,0 +1,11 @@
+{
+  "name": "one-small-forge",
+  "displayName": "One Small Forge",
+  "description": "Build, preview, edit and export CAD parts with your One Small Forge account.",
+  "version": "0.1.0",
+  "author": { "name": "Mechaghost LLC" },
+  "homepage": "https://onesmallforge.com/",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://onesmallforge.com/privacy"
+}

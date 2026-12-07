@@ -1,0 +1,8 @@
+{
+  "name": "onesmallforge-plugins",
+  "description": "One Small Forge plugins for CAD modeling and export.",
+  "owner": { "name": "Mechaghost LLC" },
+  "plugins": [
+    { "name": "one-small-forge", "source": "./plugins/one-small-forge" }
+  ]
+}

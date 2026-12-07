@@ -1,0 +1,4 @@
+interface:
+  display_name: "One Small Forge Model Styling"
+  short_description: "Choose model colors and render clean Studio images"
+  default_prompt: "Use $forge-style-model to choose finishes for this part and show me a Studio render."

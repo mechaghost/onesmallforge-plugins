@@ -1,0 +1,4 @@
+interface:
+  display_name: "One Small Forge Scan to CAD"
+  short_description: "Build editable CAD from scans or photos and compare views"
+  default_prompt: "Use $forge-scan-to-cad to rebuild this scan in One Small Forge and show matched scan and CAD views."

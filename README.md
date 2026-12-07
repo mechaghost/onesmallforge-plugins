@@ -21,7 +21,7 @@ Start a new session and sign in to One Small Forge from `/mcp`. The plugin conne
 | [Scan to CAD](skills/forge-scan-to-cad/SKILL.md) | Rebuild an editable model from photos or a scan and compare views. |
 | [Video reference](skills/forge-video-reference/SKILL.md) | Pick views from a walkaround and model the object. |
 
-Use the skills with the Forge tools they describe. See the Forge Connections page for direct setup with other agents. [Connections](https://onesmallforge.com/connections)
+The [skill guide](skills/README.md) shows what each skill needs and gives you a prompt to try. See the Forge Connections page for direct setup with other agents. [Connections](https://onesmallforge.com/connections)
 
 Edit shared skill text under `skills/`. Run `python3 build-claude.py` to update the copy in the Claude package.
 
